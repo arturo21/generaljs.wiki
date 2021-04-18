@@ -1,4 +1,4 @@
-# To work with web workers
+# To work with Web Worker
 ## get the Web Workers API interface
 ```javascript
    let wwapi=genrl.ww;
