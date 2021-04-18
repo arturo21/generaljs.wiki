@@ -20,6 +20,8 @@
 ```
 
 ## How to receive DATA from Web Socket:
+```javascript
 wsapi.receive('socket1',function(data){
      g("#responsechat").append(data);
 });
+```
