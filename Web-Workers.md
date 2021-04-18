@@ -1,16 +1,17 @@
 # To work with web workers
+## get the WebWorkers API interface
 ```javascript
-   genrl.log("*****WebWorker 1*****");
+   let wwapi=genrl.ww;
 ```
 
 ## Set the webworker
 ```javascript
-   genrl.ww.set('worker1',"./src/mods/worker1.js");
+   wwapi.set('worker1',"./src/mods/worker1.js");
 ```
 
 ## Activate the web worker
 ```javascript
-   genrl.ww.send('worker1',"Hola");
+   wwapi.send('worker1',"Hola");
 ```
 
 ## How to code the worker:
