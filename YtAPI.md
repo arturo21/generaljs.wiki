@@ -1,4 +1,4 @@
-# This is a class to show a youtube iframe through the Google Youtube API
+This is a class to show a youtube iframe through the Google Youtube API
 
 ## How to implement it
 ```javascript
