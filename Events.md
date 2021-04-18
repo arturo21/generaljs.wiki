@@ -32,7 +32,7 @@ g("#element").on(event,function(e){
 });
 ```
 
-# Else you can write a shortcut like this:
+# Else you can use a shortcut like this:
 
 ## Submit
 ```javascript
