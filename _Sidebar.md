@@ -1,5 +1,5 @@
-DOM
-getthis
-getEl
-getArgs
-getFiles
+DOM\n 
+getthis\n 
+getEl\n 
+getArgs\n 
+getFiles\n 
