@@ -1,5 +1,5 @@
 # To work with Cookies - LocalStorage - SessionStorage
-## get the Web Workers API interface
+## get the Cookies API interface
 ```javascript
    let cookies=genrl.storage;
 ```
