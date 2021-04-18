@@ -16,7 +16,7 @@
 
 ## Remove localStorage Variable
 ```javascript
-   let valuevar=cookies.rmLocal('variable1');
+   cookies.rmLocal('variable1');
 ```
 
 ## Set sessionStorage Variable
@@ -31,5 +31,5 @@
 
 ## Remove sessionStorage Variable
 ```javascript
-   let valuevar=cookies.rmSession('variable2');
+   cookies.rmSession('variable2');
 ```
